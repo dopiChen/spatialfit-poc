@@ -1,0 +1,347 @@
+{
+  "root": "spatialfit-poc",
+  "n_files": 68,
+  "total_bytes": 183567879,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 12775,
+      "sha256": "5fba9bcade0224f2f4cd3311f66ccf7023682efdca30d73d7ea4e44c0d66ae30"
+    },
+    {
+      "path": "docs/QA_preview.md",
+      "bytes": 5856,
+      "sha256": "3203dc672773bc91b0d50ce4f9b06f9266619747b80582007fa9e7e202669a95"
+    },
+    {
+      "path": "docs/renders/kitchen_001_views.png",
+      "bytes": 582981,
+      "sha256": "112c81de73413543d718e04546ec329a0c6db22ef612089a5ac8624e70dc3314"
+    },
+    {
+      "path": "docs/renders/warehouse_001_views.png",
+      "bytes": 613609,
+      "sha256": "538119539f65826b9ec28fb196343cca125a1ee542245fe3f5c9c673199e4e11"
+    },
+    {
+      "path": "out/kitchen_001/collision_report.json",
+      "bytes": 5631,
+      "sha256": "a19bab4a03a2f86d3d5aa73eef99fda499688f61369d32794f55cd3f10321ae3"
+    },
+    {
+      "path": "out/kitchen_001/objects.json",
+      "bytes": 7686,
+      "sha256": "4ca7277f1859fb329c727395408c4f1b368a517195d1f791cfb52c347f83605b"
+    },
+    {
+      "path": "out/kitchen_001/qa.jsonl",
+      "bytes": 13455,
+      "sha256": "52d2bae79d33155305c6164bbbbabba4edb9b401a6b11c75aba5b1c0fe3bdc4c"
+    },
+    {
+      "path": "out/kitchen_001/render/cam_0.json",
+      "bytes": 1519,
+      "sha256": "c1765672150f5c7e8f4eaad6122948816aa22534f8615a5b6a5a029808b782a9"
+    },
+    {
+      "path": "out/kitchen_001/render/cam_1.json",
+      "bytes": 1524,
+      "sha256": "4a46fdc433210d16e5d6235e400b4c78788783bed595519a37c433b33bd4f8ea"
+    },
+    {
+      "path": "out/kitchen_001/render/cam_2.json",
+      "bytes": 1523,
+      "sha256": "afaf1fae126ce3a3440d443ea1ec71dddadb9ec4b70e45ecb4b1f5a3b8b525b4"
+    },
+    {
+      "path": "out/kitchen_001/render/depth_0000.exr",
+      "bytes": 14761296,
+      "sha256": "66e828b03fc5264b5636cfd8b07e90cd7ec43ef48ba47b95fa0a7c868e7382af"
+    },
+    {
+      "path": "out/kitchen_001/render/depth_0000.npy",
+      "bytes": 4915328,
+      "sha256": "c78e283754772da8b68783d40db91768c806e41297c6a0a283694ab68a5e1974"
+    },
+    {
+      "path": "out/kitchen_001/render/depth_0001.exr",
+      "bytes": 14761296,
+      "sha256": "7f5f91c916cdfd31603b8eac3f5fcd37a7132f4374440dbcb74e05d62b177f48"
+    },
+    {
+      "path": "out/kitchen_001/render/depth_0001.npy",
+      "bytes": 4915328,
+      "sha256": "ec9e223b3696bd761f1904aaca58c18b38cefa6afd2576cdbe7310d64afc3ae8"
+    },
+    {
+      "path": "out/kitchen_001/render/depth_0002.exr",
+      "bytes": 14761296,
+      "sha256": "e4b20423ed387668ba50bc5b2a668cd4384e942b5cf61f112bd9f8e85e114747"
+    },
+    {
+      "path": "out/kitchen_001/render/depth_0002.npy",
+      "bytes": 4915328,
+      "sha256": "de82bea3972cb8154bc243d7e7d6dc396b53bee1b1d27da8b12332eff26730c2"
+    },
+    {
+      "path": "out/kitchen_001/render/instance_0000.npy",
+      "bytes": 9830528,
+      "sha256": "c6a1ead316d01a213f91717f37351e5a23841762469c0119a3c5c97d7fb1004b"
+    },
+    {
+      "path": "out/kitchen_001/render/instance_0001.npy",
+      "bytes": 9830528,
+      "sha256": "789138eadef14b8f2a1c6fa10dd132b5a316167d6fb2874847a29ae428ad2f85"
+    },
+    {
+      "path": "out/kitchen_001/render/instance_0002.npy",
+      "bytes": 9830528,
+      "sha256": "8e2ca5f7e9855460c72ae03005b612fcf2a3eefa99c765de453e9fafcb959149"
+    },
+    {
+      "path": "out/kitchen_001/render/instance_map.json",
+      "bytes": 1742,
+      "sha256": "803126f37c0e8fa9a224f65816cf284da8436e9af473debee6b7c6ce12d281ea"
+    },
+    {
+      "path": "out/kitchen_001/render/rgb_0000.png",
+      "bytes": 793718,
+      "sha256": "835def37ba3fa45c0e009475e5cac89b08ac258d885324ff6d0b005163f6881c"
+    },
+    {
+      "path": "out/kitchen_001/render/rgb_0001.png",
+      "bytes": 824752,
+      "sha256": "9c731f600624dd73331d59aeaaca6c20fc57d66a0b5578c00d919c03158cd7cd"
+    },
+    {
+      "path": "out/kitchen_001/render/rgb_0002.png",
+      "bytes": 835751,
+      "sha256": "1b7d593c18775eba0daf3a1e20d27d452e251d0fdfbec6188c8744b02c6aed21"
+    },
+    {
+      "path": "out/kitchen_001/render/seg_0000.png",
+      "bytes": 8929,
+      "sha256": "cf66144d5b863e81b6bd1ac7a5abe533b5d031c9df817e9dd7f557994c510d04"
+    },
+    {
+      "path": "out/kitchen_001/render/seg_0001.png",
+      "bytes": 11227,
+      "sha256": "bff7433ce6f985b70cc7a86c8de582aa8055d4ecc12dd41c22b56cd9b0cd793f"
+    },
+    {
+      "path": "out/kitchen_001/render/seg_0002.png",
+      "bytes": 13162,
+      "sha256": "9895d6c0c81406b6d607575eea4d4143803b88ba994eac039505cfaf89162082"
+    },
+    {
+      "path": "out/kitchen_001/scene.json",
+      "bytes": 7885,
+      "sha256": "ec2efc63f385a76f1b4e74da62184215176240f9d51133c1ff233a8e379bd456"
+    },
+    {
+      "path": "out/qa_all.jsonl",
+      "bytes": 26685,
+      "sha256": "9d95e105f45dd6e10b9f91d24fbd08759a5c5617db3afdf7532194fcc50c84f6"
+    },
+    {
+      "path": "out/qa_stats.json",
+      "bytes": 321,
+      "sha256": "dc1e2ee79ecacf08647fbad1004c383e6404b0e5fcc60924e04bb085f7647df4"
+    },
+    {
+      "path": "out/warehouse_001/collision_report.json",
+      "bytes": 5653,
+      "sha256": "c1eaa58d093bb14220c4d9d948fc95737590c5c99615a6dd4cd965bb0b80efca"
+    },
+    {
+      "path": "out/warehouse_001/objects.json",
+      "bytes": 7061,
+      "sha256": "43c26d2c0515973e1a52febf4d03052555342445c47289b3df1660218bc6ddc8"
+    },
+    {
+      "path": "out/warehouse_001/qa.jsonl",
+      "bytes": 13230,
+      "sha256": "04b17dfeea1c0726458816fa8d8603fae3e9cfe79698b55d1faaa4e67b6cfb48"
+    },
+    {
+      "path": "out/warehouse_001/render/cam_0.json",
+      "bytes": 1538,
+      "sha256": "eff37fc7ec0412349069c72eb04c193427ad89fe737ce8c952c5b77faff4dbb5"
+    },
+    {
+      "path": "out/warehouse_001/render/cam_1.json",
+      "bytes": 1530,
+      "sha256": "c3a5356db6678404229b01d055c35fe95faa20477d78f531b9bb050a443d5345"
+    },
+    {
+      "path": "out/warehouse_001/render/cam_2.json",
+      "bytes": 1523,
+      "sha256": "9c75f138fc0f0514d488e82fe2f884eb891aa284816dc68df8a3264b3add6d35"
+    },
+    {
+      "path": "out/warehouse_001/render/depth_0000.exr",
+      "bytes": 14761296,
+      "sha256": "5e04f4812a9ee6544406c6f8c17830d94bb64959b61a9a785b2f9af181b48bc8"
+    },
+    {
+      "path": "out/warehouse_001/render/depth_0000.npy",
+      "bytes": 4915328,
+      "sha256": "8b25262a99df9b66b57f9a6c06b6ec835265f0e82da10f068fb10b6261dcb435"
+    },
+    {
+      "path": "out/warehouse_001/render/depth_0001.exr",
+      "bytes": 14761296,
+      "sha256": "9aaa146144ca70df1e82000643065215476c2ace331174d24855ae4ed302439f"
+    },
+    {
+      "path": "out/warehouse_001/render/depth_0001.npy",
+      "bytes": 4915328,
+      "sha256": "9e4d71093343ffc01fcbbdfaafeed9d1b3307ae92682c9f44dc7d4e5d28197d3"
+    },
+    {
+      "path": "out/warehouse_001/render/depth_0002.exr",
+      "bytes": 14761296,
+      "sha256": "ea8c9921ddef324b8b293f42ba3849e95e5322e79d227ba895d55e06eb8b131a"
+    },
+    {
+      "path": "out/warehouse_001/render/depth_0002.npy",
+      "bytes": 4915328,
+      "sha256": "27c5544d973103242e20e78bfa41f46ae9a867fa67cc1e00c1ad54b999930706"
+    },
+    {
+      "path": "out/warehouse_001/render/instance_0000.npy",
+      "bytes": 9830528,
+      "sha256": "aa13e8e0c9f5621a887719feb42421f7bfb535c45c8d022f801eeb611d783f09"
+    },
+    {
+      "path": "out/warehouse_001/render/instance_0001.npy",
+      "bytes": 9830528,
+      "sha256": "dc1b52afc187c2e940eec3853fb373760b9e951393a202bec264d21df89bec8a"
+    },
+    {
+      "path": "out/warehouse_001/render/instance_0002.npy",
+      "bytes": 9830528,
+      "sha256": "1f66020c763ce752d8f185e5cd8ac8dd1bfa8db6b4d6c8d9d2a740ff4715a407"
+    },
+    {
+      "path": "out/warehouse_001/render/instance_map.json",
+      "bytes": 1325,
+      "sha256": "92f3f2a314f2fecffdb3f02f061477365571683b9507fbd614d14283ee450709"
+    },
+    {
+      "path": "out/warehouse_001/render/rgb_0000.png",
+      "bytes": 796128,
+      "sha256": "fc6e9817fa45c8d0c145d66230c3f311093fd93ffe4e4fa79eded06e930614ad"
+    },
+    {
+      "path": "out/warehouse_001/render/rgb_0001.png",
+      "bytes": 849174,
+      "sha256": "2fe6e423947f9f3f4a86ab0ccfccb2cbb75dab70f6b84ce9cc1d6c8043776fdf"
+    },
+    {
+      "path": "out/warehouse_001/render/rgb_0002.png",
+      "bytes": 865482,
+      "sha256": "7900c39e501e1e3f02798d2e4be2df180498d5859f450a9e314811fb77174352"
+    },
+    {
+      "path": "out/warehouse_001/render/seg_0000.png",
+      "bytes": 8568,
+      "sha256": "48a4cc41d0f2962feabd932c78ceef3a36dc10cef08551a451234d52aa51d3a5"
+    },
+    {
+      "path": "out/warehouse_001/render/seg_0001.png",
+      "bytes": 13951,
+      "sha256": "303975c2daca807e4c7debc5b95df6c2c617b9cdecc0cfc2f8b707a478d38d94"
+    },
+    {
+      "path": "out/warehouse_001/render/seg_0002.png",
+      "bytes": 17250,
+      "sha256": "4ffe9e1ec729b069ef5a3fd8b742866f97d060d3679d24fdc2d4b395dc9b1a69"
+    },
+    {
+      "path": "out/warehouse_001/scene.json",
+      "bytes": 6552,
+      "sha256": "e8a8a5211c991ae61449760b989d8e397cbea5430cc635b564286389ff670380"
+    },
+    {
+      "path": "scripts/01_build_scenes.py",
+      "bytes": 2005,
+      "sha256": "88f57e74985e812dd711b26b4d45da895d81ab42010ef13cce65e01643d876cf"
+    },
+    {
+      "path": "scripts/02_physics.py",
+      "bytes": 1592,
+      "sha256": "e4e0fd020b3c6d878a5d4c3407ca4c97fa6abcf9966f853768eb6dbd5c386b8c"
+    },
+    {
+      "path": "scripts/03_render.py",
+      "bytes": 17728,
+      "sha256": "b015cd56dde595b43ffbd8d1d36e957b7f1817d2f7485103e4db8343ebba7f0e"
+    },
+    {
+      "path": "scripts/04_make_qa.py",
+      "bytes": 1663,
+      "sha256": "78819cb98fa2017ce2d21ddd47ae24a18d681f4a8fbb73bd1d42d8cbce8e645e"
+    },
+    {
+      "path": "scripts/05_evaluate.py",
+      "bytes": 14107,
+      "sha256": "4027770a44a8f18a60478bdcf41167d5577281686c751dfa11d7369c02530a79"
+    },
+    {
+      "path": "scripts/06_make_docs.py",
+      "bytes": 7439,
+      "sha256": "3ee69c2a045eabbc55e73e25892af52c43d6e948db00db0dcb5a8fbf3d834000"
+    },
+    {
+      "path": "scripts/07_vlm_baseline.py",
+      "bytes": 9597,
+      "sha256": "a7adcfe7606baaffdef29f2afe30487a9edbfb738bd4d4ed0864cb4b1f752375"
+    },
+    {
+      "path": "scripts/08_vlm_report.py",
+      "bytes": 35259,
+      "sha256": "a2f4b2b6969308f26bf99ddc470c3885154ea8c56a3cc8e2ad6298a13632d24a"
+    },
+    {
+      "path": "spatialfit/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "spatialfit/catalog.py",
+      "bytes": 5171,
+      "sha256": "56dd2a9fd1022f6250278234af86145820fb16a7d3655e783dba57e2aa9fc8a4"
+    },
+    {
+      "path": "spatialfit/geometry.py",
+      "bytes": 8167,
+      "sha256": "d86979731dcde6c2ff1e5912aee3358bfd9cab43c57cb60c2e3281ca9e5752e5"
+    },
+    {
+      "path": "spatialfit/physics.py",
+      "bytes": 8951,
+      "sha256": "31c59d80720921ad5982be4b32f7495efd966211c3171c13ccaefdac6de425e0"
+    },
+    {
+      "path": "spatialfit/spec.py",
+      "bytes": 13380,
+      "sha256": "4e2047bf9990ccfd8ab5aa41bce596aac960204026fb9e6e3af457d37b0e87dc"
+    },
+    {
+      "path": "spatialfit/tasks.py",
+      "bytes": 11536,
+      "sha256": "f8828c484e5fed1111366949bcb1ab0b1626d42881ac7605b7f06d4ab4cb4db3"
+    },
+    {
+      "path": "spatialfit/util.py",
+      "bytes": 1299,
+      "sha256": "3038d69541635700c58b79531888a8db0de5cdab91eb6454e78895e260fe0a61"
+    },
+    {
+      "path": "空间适配数据集-SpatialFit.md",
+      "bytes": 27377,
+      "sha256": "608e0ea8d1282d5ba3cd6bbefe6caed033a9be327279cc6e5a3cf5b70d5a7b7e"
+    }
+  ]
+}

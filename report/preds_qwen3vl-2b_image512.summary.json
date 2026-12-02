@@ -1,0 +1,11 @@
+{
+  "model": "qwen3vl-2b",
+  "model_path": "/disk/guozh/huggingface/Qwen3-VL-2B-Instruct",
+  "mode": "image",
+  "max_edge": 512,
+  "n": 30,
+  "correct": 13,
+  "accuracy": 0.4333,
+  "total_s": 15.9,
+  "preds": "report/preds_qwen3vl-2b_image512.jsonl"
+}

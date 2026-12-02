@@ -1,0 +1,11 @@
+{
+  "model": "qwen3vl-4b",
+  "model_path": "/disk/zhangzy/models/Qwen3-VL-4B-Instruct",
+  "mode": "image",
+  "max_edge": 512,
+  "n": 30,
+  "correct": 12,
+  "accuracy": 0.4,
+  "total_s": 78.4,
+  "preds": "report/preds_qwen3vl-4b_image.jsonl"
+}

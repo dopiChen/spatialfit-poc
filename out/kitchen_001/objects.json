@@ -1,0 +1,490 @@
+[
+  {
+    "obj_id": "pot",
+    "instance_id": "pot_0",
+    "category": "pot",
+    "label": "汤锅",
+    "label_en": "stock pot",
+    "rigid": "cylinder",
+    "size_cm": [
+      28.0,
+      25.0,
+      26.0
+    ],
+    "color_rgb": [
+      0.68,
+      0.7,
+      0.72
+    ],
+    "parts": [
+      {
+        "type": "cyl",
+        "d": 24,
+        "h": 22,
+        "offset": [
+          0.0,
+          0.0,
+          11.0
+        ],
+        "mat": "body"
+      },
+      {
+        "type": "cyl",
+        "d": 25,
+        "h": 2,
+        "offset": [
+          0.0,
+          0.0,
+          23.0
+        ],
+        "mat": "accent"
+      },
+      {
+        "type": "cyl",
+        "d": 5,
+        "h": 2,
+        "offset": [
+          0.0,
+          0.0,
+          25.0
+        ],
+        "mat": "dark"
+      },
+      {
+        "type": "box",
+        "size": [
+          2,
+          4,
+          2
+        ],
+        "offset": [
+          -13,
+          0.0,
+          17.0
+        ],
+        "mat": "dark"
+      },
+      {
+        "type": "box",
+        "size": [
+          2,
+          4,
+          2
+        ],
+        "offset": [
+          13,
+          0.0,
+          17.0
+        ],
+        "mat": "dark"
+      }
+    ],
+    "pose": {
+      "center_cm": [
+        0.0,
+        21.0,
+        50.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "pose is only the rendered stage pose, never used as an answer"
+    },
+    "bbox_cm": {
+      "min": [
+        -14.0,
+        8.5,
+        37.0
+      ],
+      "max": [
+        14.0,
+        33.5,
+        63.0
+      ]
+    },
+    "role": "placed",
+    "support": "level_2",
+    "movable": true
+  },
+  {
+    "obj_id": "cereal_box",
+    "instance_id": "cereal_box_1",
+    "category": "cereal_box",
+    "label": "麦片盒",
+    "label_en": "cereal box",
+    "rigid": "box",
+    "size_cm": [
+      19.0,
+      8.0,
+      30.0
+    ],
+    "color_rgb": [
+      0.72,
+      0.14,
+      0.1
+    ],
+    "parts": [
+      {
+        "type": "box",
+        "size": [
+          19,
+          8,
+          27
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          13.5
+        ],
+        "mat": "body"
+      },
+      {
+        "type": "box",
+        "size": [
+          19,
+          8,
+          3
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          28.5
+        ],
+        "mat": "accent"
+      }
+    ],
+    "pose": {
+      "center_cm": [
+        -16.0,
+        20.0,
+        88.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "pose is only the rendered stage pose, never used as an answer"
+    },
+    "bbox_cm": {
+      "min": [
+        -25.5,
+        16.0,
+        73.0
+      ],
+      "max": [
+        -6.5,
+        24.0,
+        103.0
+      ]
+    },
+    "role": "placed",
+    "support": "level_3",
+    "movable": true
+  },
+  {
+    "obj_id": "bottle",
+    "instance_id": "bottle_2",
+    "category": "bottle",
+    "label": "玻璃瓶",
+    "label_en": "glass bottle",
+    "rigid": "cylinder",
+    "size_cm": [
+      8.0,
+      8.0,
+      31.0
+    ],
+    "color_rgb": [
+      0.2,
+      0.38,
+      0.22
+    ],
+    "parts": [
+      {
+        "type": "cyl",
+        "d": 8,
+        "h": 22,
+        "offset": [
+          0.0,
+          0.0,
+          11.0
+        ],
+        "mat": "body"
+      },
+      {
+        "type": "cyl",
+        "d": 3.2,
+        "h": 6,
+        "offset": [
+          0.0,
+          0.0,
+          25.0
+        ],
+        "mat": "body"
+      },
+      {
+        "type": "cyl",
+        "d": 3.6,
+        "h": 3,
+        "offset": [
+          0.0,
+          0.0,
+          29.5
+        ],
+        "mat": "dark"
+      }
+    ],
+    "pose": {
+      "center_cm": [
+        55.0,
+        16.0,
+        105.5
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "pose is only the rendered stage pose, never used as an answer"
+    },
+    "bbox_cm": {
+      "min": [
+        51.0,
+        12.0,
+        90.0
+      ],
+      "max": [
+        59.0,
+        20.0,
+        121.0
+      ]
+    },
+    "role": "candidate",
+    "support": "counter",
+    "movable": true
+  },
+  {
+    "obj_id": "thermos",
+    "instance_id": "thermos_3",
+    "category": "thermos",
+    "label": "保温壶",
+    "label_en": "vacuum flask",
+    "rigid": "cylinder",
+    "size_cm": [
+      11.0,
+      11.0,
+      44.0
+    ],
+    "color_rgb": [
+      0.8,
+      0.82,
+      0.85
+    ],
+    "parts": [
+      {
+        "type": "cyl",
+        "d": 11,
+        "h": 38,
+        "offset": [
+          0.0,
+          0.0,
+          19.0
+        ],
+        "mat": "body"
+      },
+      {
+        "type": "cyl",
+        "d": 9.6,
+        "h": 6,
+        "offset": [
+          0.0,
+          0.0,
+          41.0
+        ],
+        "mat": "accent"
+      }
+    ],
+    "pose": {
+      "center_cm": [
+        95.0,
+        16.0,
+        112.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "pose is only the rendered stage pose, never used as an answer"
+    },
+    "bbox_cm": {
+      "min": [
+        89.5,
+        10.5,
+        90.0
+      ],
+      "max": [
+        100.5,
+        21.5,
+        134.0
+      ]
+    },
+    "role": "candidate",
+    "support": "counter",
+    "movable": true
+  },
+  {
+    "obj_id": "air_fryer",
+    "instance_id": "air_fryer_4",
+    "category": "air_fryer",
+    "label": "空气炸锅",
+    "label_en": "air fryer",
+    "rigid": "box",
+    "size_cm": [
+      32.0,
+      36.0,
+      36.0
+    ],
+    "color_rgb": [
+      0.16,
+      0.17,
+      0.19
+    ],
+    "parts": [
+      {
+        "type": "box",
+        "size": [
+          32,
+          36,
+          30
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          15.0
+        ],
+        "mat": "body"
+      },
+      {
+        "type": "box",
+        "size": [
+          28,
+          30,
+          6
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          33.0
+        ],
+        "mat": "accent"
+      },
+      {
+        "type": "box",
+        "size": [
+          6,
+          2,
+          4
+        ],
+        "offset": [
+          0.0,
+          16.5,
+          26.0
+        ],
+        "mat": "dark"
+      }
+    ],
+    "pose": {
+      "center_cm": [
+        150.0,
+        20.0,
+        108.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "pose is only the rendered stage pose, never used as an answer"
+    },
+    "bbox_cm": {
+      "min": [
+        134.0,
+        2.0,
+        90.0
+      ],
+      "max": [
+        166.0,
+        38.0,
+        126.0
+      ]
+    },
+    "role": "candidate",
+    "support": "counter",
+    "movable": true
+  },
+  {
+    "obj_id": "cutting_board",
+    "instance_id": "cutting_board_5",
+    "category": "cutting_board",
+    "label": "案板",
+    "label_en": "cutting board",
+    "rigid": "box",
+    "size_cm": [
+      74.0,
+      28.0,
+      3.0
+    ],
+    "color_rgb": [
+      0.76,
+      0.58,
+      0.34
+    ],
+    "parts": [
+      {
+        "type": "box",
+        "size": [
+          74,
+          28,
+          3
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          1.5
+        ],
+        "mat": "body"
+      }
+    ],
+    "pose": {
+      "center_cm": [
+        212.0,
+        16.0,
+        91.5
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "pose is only the rendered stage pose, never used as an answer"
+    },
+    "bbox_cm": {
+      "min": [
+        175.0,
+        2.0,
+        90.0
+      ],
+      "max": [
+        249.0,
+        30.0,
+        93.0
+      ]
+    },
+    "role": "candidate",
+    "support": "counter",
+    "movable": true
+  }
+]

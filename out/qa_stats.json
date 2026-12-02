@@ -1,0 +1,22 @@
+{
+  "total": 30,
+  "by_type": {
+    "fit": 16,
+    "measure": 8,
+    "consequence": 6
+  },
+  "by_scene": {
+    "kitchen_001": 15,
+    "warehouse_001": 15
+  },
+  "fit_buckets": {
+    "positive": 6,
+    "negative": 6,
+    "critical": 4
+  },
+  "hard_levels": {
+    "easy": 20,
+    "hard": 9,
+    "multi-constraint": 1
+  }
+}

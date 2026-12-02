@@ -1,0 +1,452 @@
+[
+  {
+    "obj_id": "crate",
+    "instance_id": "crate_0",
+    "category": "crate",
+    "label": "周转箱",
+    "label_en": "plastic crate",
+    "rigid": "box",
+    "size_cm": [
+      90.0,
+      55.0,
+      34.0
+    ],
+    "color_rgb": [
+      0.18,
+      0.42,
+      0.66
+    ],
+    "parts": [
+      {
+        "type": "box",
+        "size": [
+          90,
+          55,
+          26
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          13.0
+        ],
+        "mat": "body"
+      },
+      {
+        "type": "box",
+        "size": [
+          90,
+          55,
+          8
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          30.0
+        ],
+        "mat": "accent"
+      }
+    ],
+    "pose": {
+      "center_cm": [
+        0.0,
+        30.0,
+        68.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "pose is only the rendered stage pose, never used as an answer"
+    },
+    "bbox_cm": {
+      "min": [
+        -45.0,
+        2.5,
+        51.0
+      ],
+      "max": [
+        45.0,
+        57.5,
+        85.0
+      ]
+    },
+    "role": "placed",
+    "support": "level_2",
+    "movable": true
+  },
+  {
+    "obj_id": "foam_box",
+    "instance_id": "foam_box_1",
+    "category": "foam_box",
+    "label": "泡沫箱",
+    "label_en": "foam box",
+    "rigid": "box",
+    "size_cm": [
+      70.0,
+      50.0,
+      28.0
+    ],
+    "color_rgb": [
+      0.92,
+      0.93,
+      0.94
+    ],
+    "parts": [
+      {
+        "type": "box",
+        "size": [
+          70,
+          50,
+          25
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          12.5
+        ],
+        "mat": "body"
+      },
+      {
+        "type": "box",
+        "size": [
+          70,
+          50,
+          3
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          26.5
+        ],
+        "mat": "accent"
+      }
+    ],
+    "pose": {
+      "center_cm": [
+        -5.0,
+        30.0,
+        28.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "pose is only the rendered stage pose, never used as an answer"
+    },
+    "bbox_cm": {
+      "min": [
+        -40.0,
+        5.0,
+        14.0
+      ],
+      "max": [
+        30.0,
+        55.0,
+        42.0
+      ]
+    },
+    "role": "placed",
+    "support": "level_1",
+    "movable": true
+  },
+  {
+    "obj_id": "pallet",
+    "instance_id": "pallet_2",
+    "category": "pallet",
+    "label": "托盘",
+    "label_en": "loaded pallet",
+    "rigid": "box",
+    "size_cm": [
+      110.0,
+      80.0,
+      30.0
+    ],
+    "color_rgb": [
+      0.55,
+      0.42,
+      0.26
+    ],
+    "parts": [
+      {
+        "type": "box",
+        "size": [
+          110,
+          80,
+          14
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          7.0
+        ],
+        "mat": "body"
+      },
+      {
+        "type": "box",
+        "size": [
+          100,
+          70,
+          16
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          22.0
+        ],
+        "mat": "accent"
+      }
+    ],
+    "pose": {
+      "center_cm": [
+        0.0,
+        150.0,
+        15.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "pose is only the rendered stage pose, never used as an answer"
+    },
+    "bbox_cm": {
+      "min": [
+        -55.0,
+        110.0,
+        0.0
+      ],
+      "max": [
+        55.0,
+        190.0,
+        30.0
+      ]
+    },
+    "role": "candidate",
+    "support": "floor",
+    "movable": true
+  },
+  {
+    "obj_id": "carton",
+    "instance_id": "carton_3",
+    "category": "carton",
+    "label": "纸箱",
+    "label_en": "cardboard carton",
+    "rigid": "box",
+    "size_cm": [
+      60.0,
+      50.0,
+      48.0
+    ],
+    "color_rgb": [
+      0.64,
+      0.48,
+      0.3
+    ],
+    "parts": [
+      {
+        "type": "box",
+        "size": [
+          60,
+          50,
+          44
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          22.0
+        ],
+        "mat": "body"
+      },
+      {
+        "type": "box",
+        "size": [
+          60,
+          50,
+          4
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          46.0
+        ],
+        "mat": "accent"
+      }
+    ],
+    "pose": {
+      "center_cm": [
+        -150.0,
+        110.0,
+        24.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "pose is only the rendered stage pose, never used as an answer"
+    },
+    "bbox_cm": {
+      "min": [
+        -180.0,
+        85.0,
+        0.0
+      ],
+      "max": [
+        -120.0,
+        135.0,
+        48.0
+      ]
+    },
+    "role": "candidate",
+    "support": "floor",
+    "movable": true
+  },
+  {
+    "obj_id": "drum",
+    "instance_id": "drum_4",
+    "category": "drum",
+    "label": "圆柱桶",
+    "label_en": "steel drum",
+    "rigid": "cylinder",
+    "size_cm": [
+      58.0,
+      58.0,
+      42.0
+    ],
+    "color_rgb": [
+      0.22,
+      0.3,
+      0.38
+    ],
+    "parts": [
+      {
+        "type": "cyl",
+        "d": 58,
+        "h": 40,
+        "offset": [
+          0.0,
+          0.0,
+          20.0
+        ],
+        "mat": "body"
+      },
+      {
+        "type": "cyl",
+        "d": 56,
+        "h": 2,
+        "offset": [
+          0.0,
+          0.0,
+          41.0
+        ],
+        "mat": "accent"
+      }
+    ],
+    "pose": {
+      "center_cm": [
+        130.0,
+        105.0,
+        21.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "pose is only the rendered stage pose, never used as an answer"
+    },
+    "bbox_cm": {
+      "min": [
+        101.0,
+        76.0,
+        0.0
+      ],
+      "max": [
+        159.0,
+        134.0,
+        42.0
+      ]
+    },
+    "role": "candidate",
+    "support": "floor",
+    "movable": true
+  },
+  {
+    "obj_id": "long_bin",
+    "instance_id": "long_bin_5",
+    "category": "long_bin",
+    "label": "长条周转箱",
+    "label_en": "long parts bin",
+    "rigid": "box",
+    "size_cm": [
+      105.0,
+      40.0,
+      22.0
+    ],
+    "color_rgb": [
+      0.9,
+      0.55,
+      0.12
+    ],
+    "parts": [
+      {
+        "type": "box",
+        "size": [
+          105,
+          40,
+          19
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          9.5
+        ],
+        "mat": "body"
+      },
+      {
+        "type": "box",
+        "size": [
+          105,
+          40,
+          3
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          20.5
+        ],
+        "mat": "accent"
+      }
+    ],
+    "pose": {
+      "center_cm": [
+        -40.0,
+        250.0,
+        11.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "note": "pose is only the rendered stage pose, never used as an answer"
+    },
+    "bbox_cm": {
+      "min": [
+        -92.5,
+        230.0,
+        0.0
+      ],
+      "max": [
+        12.5,
+        270.0,
+        22.0
+      ]
+    },
+    "role": "candidate",
+    "support": "floor",
+    "movable": true
+  }
+]

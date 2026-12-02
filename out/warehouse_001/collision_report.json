@@ -1,0 +1,266 @@
+{
+  "scene_id": "warehouse_001",
+  "engine": "pybullet API 202010061",
+  "dt_s": 0.004166666666666667,
+  "fit_cases": [
+    {
+      "qid": "warehouse_q01",
+      "object": "crate",
+      "level": 2,
+      "expected": "yes",
+      "observed": "yes",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          30.0,
+          68.5
+        ],
+        "initial_penetration_cm": 0.0,
+        "max_penetration_cm": 0.112,
+        "final_pos_cm": [
+          -0.0,
+          30.0,
+          68.0
+        ],
+        "drift_cm": 0.501,
+        "tilt_deg": 0.0
+      },
+      "insertion": {
+        "insertion_blocked": false,
+        "blocked_at_y_cm": null,
+        "front_opening_y_cm": 60.0,
+        "final_y_cm": 30.0
+      }
+    },
+    {
+      "qid": "warehouse_q02",
+      "object": "foam_box",
+      "level": 1,
+      "expected": "yes",
+      "observed": "yes",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          30.0,
+          28.5
+        ],
+        "initial_penetration_cm": 0.0,
+        "max_penetration_cm": 0.112,
+        "final_pos_cm": [
+          -0.0,
+          30.0,
+          28.0
+        ],
+        "drift_cm": 0.501,
+        "tilt_deg": 0.0
+      },
+      "insertion": {
+        "insertion_blocked": false,
+        "blocked_at_y_cm": null,
+        "front_opening_y_cm": 60.0,
+        "final_y_cm": 30.0
+      }
+    },
+    {
+      "qid": "warehouse_q03",
+      "object": "foam_box",
+      "level": 2,
+      "expected": "yes",
+      "observed": "yes",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          30.0,
+          65.5
+        ],
+        "initial_penetration_cm": 0.0,
+        "max_penetration_cm": 0.112,
+        "final_pos_cm": [
+          -0.0,
+          30.0,
+          65.0
+        ],
+        "drift_cm": 0.501,
+        "tilt_deg": 0.0
+      },
+      "insertion": {
+        "insertion_blocked": false,
+        "blocked_at_y_cm": null,
+        "front_opening_y_cm": 60.0,
+        "final_y_cm": 30.0
+      }
+    },
+    {
+      "qid": "warehouse_q04",
+      "object": "carton",
+      "level": 1,
+      "expected": "no",
+      "observed": "no",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          30.0,
+          38.5
+        ],
+        "initial_penetration_cm": 13.5,
+        "max_penetration_cm": 13.5,
+        "final_pos_cm": [
+          1.61,
+          30.54,
+          32.2
+        ],
+        "drift_cm": 6.529,
+        "tilt_deg": 10.07
+      },
+      "insertion": {
+        "insertion_blocked": true,
+        "blocked_at_y_cm": 84.5,
+        "front_opening_y_cm": 60.0,
+        "final_y_cm": 84.5
+      }
+    },
+    {
+      "qid": "warehouse_q05",
+      "object": "drum",
+      "level": 1,
+      "expected": "no",
+      "observed": "no",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          30.0,
+          35.5
+        ],
+        "initial_penetration_cm": 7.5,
+        "max_penetration_cm": 10.664,
+        "final_pos_cm": [
+          1.27,
+          37.7,
+          27.13
+        ],
+        "drift_cm": 11.449,
+        "tilt_deg": 0.29
+      },
+      "insertion": {
+        "insertion_blocked": true,
+        "blocked_at_y_cm": 88.5,
+        "front_opening_y_cm": 60.0,
+        "final_y_cm": 88.5
+      }
+    },
+    {
+      "qid": "warehouse_q06",
+      "object": "long_bin",
+      "level": 2,
+      "expected": "no",
+      "observed": "no",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          30.0,
+          62.5
+        ],
+        "initial_penetration_cm": 0.0,
+        "max_penetration_cm": 0.112,
+        "final_pos_cm": [
+          0.0,
+          30.0,
+          62.0
+        ],
+        "drift_cm": 0.501,
+        "tilt_deg": 0.0
+      },
+      "insertion": {
+        "insertion_blocked": true,
+        "blocked_at_y_cm": 79.5,
+        "front_opening_y_cm": 60.0,
+        "final_y_cm": 79.5
+      }
+    },
+    {
+      "qid": "warehouse_q07",
+      "object": "drum",
+      "level": 2,
+      "expected": "yes",
+      "observed": "yes",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          30.0,
+          72.5
+        ],
+        "initial_penetration_cm": 0.0,
+        "max_penetration_cm": 0.04,
+        "final_pos_cm": [
+          0.0,
+          30.0,
+          72.0
+        ],
+        "drift_cm": 0.501,
+        "tilt_deg": 0.0
+      },
+      "insertion": {
+        "insertion_blocked": false,
+        "blocked_at_y_cm": null,
+        "front_opening_y_cm": 60.0,
+        "final_y_cm": 30.0
+      }
+    },
+    {
+      "qid": "warehouse_q08",
+      "object": "pallet",
+      "level": 1,
+      "expected": "no",
+      "observed": "no",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          30.0,
+          29.5
+        ],
+        "initial_penetration_cm": 5.0,
+        "max_penetration_cm": 15.021,
+        "final_pos_cm": [
+          -4.67,
+          5.64,
+          30.54
+        ],
+        "drift_cm": 24.827,
+        "tilt_deg": 9.05
+      },
+      "insertion": {
+        "insertion_blocked": true,
+        "blocked_at_y_cm": 99.5,
+        "front_opening_y_cm": 60.0,
+        "final_y_cm": 99.5
+      }
+    }
+  ],
+  "consequence_cases": [
+    {
+      "qid": "warehouse_q13",
+      "kind": "stability",
+      "object": "foam_box",
+      "level": 1,
+      "overhang_cm": 30.0,
+      "tilt_deg": 27.28,
+      "fell_off": false,
+      "physically_stable": false,
+      "matches_answer": true
+    }
+  ],
+  "summary": {
+    "fit_total": 8,
+    "fit_consistent": 8,
+    "consequence_total": 1,
+    "consequence_consistent": 1
+  }
+}

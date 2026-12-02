@@ -1,0 +1,266 @@
+{
+  "scene_id": "kitchen_001",
+  "engine": "pybullet API 202010061",
+  "dt_s": 0.004166666666666667,
+  "fit_cases": [
+    {
+      "qid": "kitchen_q01",
+      "object": "cereal_box",
+      "level": 3,
+      "expected": "yes",
+      "observed": "yes",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          21.0,
+          88.5
+        ],
+        "initial_penetration_cm": 0.0,
+        "max_penetration_cm": 0.112,
+        "final_pos_cm": [
+          0.0,
+          21.0,
+          88.0
+        ],
+        "drift_cm": 0.501,
+        "tilt_deg": 0.0
+      },
+      "insertion": {
+        "insertion_blocked": false,
+        "blocked_at_y_cm": null,
+        "front_opening_y_cm": 40.0,
+        "final_y_cm": 21.0
+      }
+    },
+    {
+      "qid": "kitchen_q02",
+      "object": "pot",
+      "level": 2,
+      "expected": "yes",
+      "observed": "yes",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          21.0,
+          50.5
+        ],
+        "initial_penetration_cm": 0.0,
+        "max_penetration_cm": 0.029,
+        "final_pos_cm": [
+          0.0,
+          21.0,
+          50.0
+        ],
+        "drift_cm": 0.501,
+        "tilt_deg": 0.0
+      },
+      "insertion": {
+        "insertion_blocked": false,
+        "blocked_at_y_cm": null,
+        "front_opening_y_cm": 40.0,
+        "final_y_cm": 21.0
+      }
+    },
+    {
+      "qid": "kitchen_q03",
+      "object": "pot",
+      "level": 3,
+      "expected": "yes",
+      "observed": "yes",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          21.0,
+          86.5
+        ],
+        "initial_penetration_cm": 0.0,
+        "max_penetration_cm": 0.029,
+        "final_pos_cm": [
+          0.0,
+          21.0,
+          86.0
+        ],
+        "drift_cm": 0.501,
+        "tilt_deg": 0.0
+      },
+      "insertion": {
+        "insertion_blocked": false,
+        "blocked_at_y_cm": null,
+        "front_opening_y_cm": 40.0,
+        "final_y_cm": 21.0
+      }
+    },
+    {
+      "qid": "kitchen_q04",
+      "object": "thermos",
+      "level": 1,
+      "expected": "no",
+      "observed": "no",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          21.0,
+          29.5
+        ],
+        "initial_penetration_cm": 16.5,
+        "max_penetration_cm": 17.068,
+        "final_pos_cm": [
+          4.36,
+          20.6,
+          29.43
+        ],
+        "drift_cm": 4.376,
+        "tilt_deg": 11.33
+      },
+      "insertion": {
+        "insertion_blocked": true,
+        "blocked_at_y_cm": 45.0,
+        "front_opening_y_cm": 40.0,
+        "final_y_cm": 45.0
+      }
+    },
+    {
+      "qid": "kitchen_q05",
+      "object": "thermos",
+      "level": 2,
+      "expected": "no",
+      "observed": "no",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          21.0,
+          59.5
+        ],
+        "initial_penetration_cm": 10.5,
+        "max_penetration_cm": 11.135,
+        "final_pos_cm": [
+          4.21,
+          20.8,
+          59.5
+        ],
+        "drift_cm": 4.216,
+        "tilt_deg": 11.31
+      },
+      "insertion": {
+        "insertion_blocked": true,
+        "blocked_at_y_cm": 45.0,
+        "front_opening_y_cm": 40.0,
+        "final_y_cm": 45.0
+      }
+    },
+    {
+      "qid": "kitchen_q06",
+      "object": "air_fryer",
+      "level": 1,
+      "expected": "no",
+      "observed": "no",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          21.0,
+          25.5
+        ],
+        "initial_penetration_cm": 8.5,
+        "max_penetration_cm": 8.5,
+        "final_pos_cm": [
+          -0.0,
+          21.0,
+          24.99
+        ],
+        "drift_cm": 0.514,
+        "tilt_deg": 0.0
+      },
+      "insertion": {
+        "insertion_blocked": true,
+        "blocked_at_y_cm": 57.5,
+        "front_opening_y_cm": 40.0,
+        "final_y_cm": 57.5
+      }
+    },
+    {
+      "qid": "kitchen_q07",
+      "object": "cutting_board",
+      "level": 2,
+      "expected": "yes",
+      "observed": "yes",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          21.0,
+          39.0
+        ],
+        "initial_penetration_cm": 0.0,
+        "max_penetration_cm": 0.112,
+        "final_pos_cm": [
+          -0.0,
+          21.0,
+          38.5
+        ],
+        "drift_cm": 0.501,
+        "tilt_deg": 0.0
+      },
+      "insertion": {
+        "insertion_blocked": false,
+        "blocked_at_y_cm": null,
+        "front_opening_y_cm": 40.0,
+        "final_y_cm": 21.0
+      }
+    },
+    {
+      "qid": "kitchen_q08",
+      "object": "cereal_box",
+      "level": 1,
+      "expected": "no",
+      "observed": "no",
+      "consistent": true,
+      "place": {
+        "spawn_cm": [
+          0.0,
+          21.0,
+          22.5
+        ],
+        "initial_penetration_cm": 2.5,
+        "max_penetration_cm": 2.5,
+        "final_pos_cm": [
+          0.0,
+          21.0,
+          22.01
+        ],
+        "drift_cm": 0.488,
+        "tilt_deg": 0.0
+      },
+      "insertion": {
+        "insertion_blocked": true,
+        "blocked_at_y_cm": 43.5,
+        "front_opening_y_cm": 40.0,
+        "final_y_cm": 43.5
+      }
+    }
+  ],
+  "consequence_cases": [
+    {
+      "qid": "kitchen_q15",
+      "kind": "stability",
+      "object": "pot",
+      "level": 2,
+      "overhang_cm": 6.0,
+      "tilt_deg": 0.0,
+      "fell_off": false,
+      "physically_stable": true,
+      "matches_answer": true
+    }
+  ],
+  "summary": {
+    "fit_total": 8,
+    "fit_consistent": 8,
+    "consequence_total": 1,
+    "consequence_consistent": 1
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "27": {
+    "name": "air_fryer_4",
+    "category_id": 2
+  },
+  "9": {
+    "name": "back_panel",
+    "category_id": 1
+  },
+  "15": {
+    "name": "backsplash",
+    "category_id": 1
+  },
+  "25": {
+    "name": "bottle_2",
+    "category_id": 2
+  },
+  "6": {
+    "name": "carcass_bottom",
+    "category_id": 1
+  },
+  "24": {
+    "name": "cereal_box_1",
+    "category_id": 2
+  },
+  "13": {
+    "name": "counter_base",
+    "category_id": 1
+  },
+  "14": {
+    "name": "counter_top",
+    "category_id": 1
+  },
+  "28": {
+    "name": "cutting_board_5",
+    "category_id": 2
+  },
+  "16": {
+    "name": "door_left",
+    "category_id": 1
+  },
+  "17": {
+    "name": "door_left_handle",
+    "category_id": 1
+  },
+  "18": {
+    "name": "door_right",
+    "category_id": 1
+  },
+  "19": {
+    "name": "door_right_handle",
+    "category_id": 1
+  },
+  "20": {
+    "name": "outlet_plate",
+    "category_id": 1
+  },
+  "5": {
+    "name": "plinth",
+    "category_id": 1
+  },
+  "23": {
+    "name": "pot_0",
+    "category_id": 2
+  },
+  "1": {
+    "name": "room_floor",
+    "category_id": 1
+  },
+  "2": {
+    "name": "room_wall_0",
+    "category_id": 1
+  },
+  "3": {
+    "name": "room_wall_1",
+    "category_id": 1
+  },
+  "4": {
+    "name": "room_wall_2",
+    "category_id": 1
+  },
+  "10": {
+    "name": "shelf_1",
+    "category_id": 1
+  },
+  "11": {
+    "name": "shelf_2",
+    "category_id": 1
+  },
+  "7": {
+    "name": "side_left",
+    "category_id": 1
+  },
+  "8": {
+    "name": "side_right",
+    "category_id": 1
+  },
+  "21": {
+    "name": "socket_-2.0",
+    "category_id": 1
+  },
+  "22": {
+    "name": "socket_2.0",
+    "category_id": 1
+  },
+  "26": {
+    "name": "thermos_3",
+    "category_id": 2
+  },
+  "12": {
+    "name": "top_panel",
+    "category_id": 1
+  }
+}
